@@ -6,7 +6,6 @@
 </a>
 
 <br/>
-<br/>
 
 [![Build Status](https://github.com/point72/csp-bot/actions/workflows/build.yml/badge.svg?branch=main&event=push)](https://github.com/point72/csp-bot/actions/workflows/build.yml)
 [![GitHub issues](https://img.shields.io/github/issues/point72/csp-bot.svg)](https://github.com/point72/csp-bot/issues)
