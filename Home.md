@@ -1,4 +1,9 @@
-# csp bot framework
+<a href="https://github.com/point72/csp-bot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/point72/csp-bot/raw/main/docs/img/logo-name-dark.png?raw=true">
+    <img alt="csp-bot logo, overlapping blue speech bubbles" src="https://github.com/point72/csp-bot/raw/main/docs/img/logo-name.png?raw=true" width="400">
+  </picture>
+</a>
 
 [![Build Status](https://github.com/point72/csp-bot/actions/workflows/build.yml/badge.svg?branch=main&event=push)](https://github.com/point72/csp-bot/actions/workflows/build.yml)
 [![GitHub issues](https://img.shields.io/github/issues/point72/csp-bot.svg)](https://github.com/point72/csp-bot/issues)
