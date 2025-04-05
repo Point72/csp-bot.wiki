@@ -5,13 +5,13 @@ You need Python >=3.9 on your machine to install `csp-bot`.
 ## Install with `pip`
 
 ```bash
-pip install csp csp-bot
+pip install csp-bot
 ```
 
 ## Install with `conda`
 
 ```bash
-conda install csp csp-bot --channel conda-forge
+conda install csp-bot --channel conda-forge
 ```
 
 ## Source installation

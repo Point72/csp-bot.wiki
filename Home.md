@@ -14,7 +14,12 @@
 
 ## Features
 
-[More information is available in our wiki](https://github.com/point72/csp-bot/wiki)
+`csp-bot` is a framework for building chat bots.
+It is built on [csp](https://github.com/point72/csp), [csp-gateway](https://github.com/point72/csp-gateway), and [ccflow](https://github.com/point72/ccflow)
+
+`csp-bot` makes it easy to build extensible command-driven bots.
+
+For a detailed overview and examples, see our [Documentation](https://github.com/Point72/csp-bot/wiki/Overview).
 
 ## Installation
 

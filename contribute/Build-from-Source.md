@@ -1,4 +1,4 @@
-`csp-bot` is written in Python. While prebuilt wheels are provided for end users, it is also straightforward to build `csp-bot` from either the Python [source distribution](https://packaging.python.org/en/latest/specifications/source-distribution-format/) or the GitHub repository.
+`csp-bot` is written in Python and Javascript. While prebuilt wheels are provided for end users, it is also straightforward to build `csp-bot` from either the Python [source distribution](https://packaging.python.org/en/latest/specifications/source-distribution-format/) or the GitHub repository.
 
 ## Table of Contents
 
@@ -28,14 +28,12 @@ test                           run the tests
 
 ## Prerequisites
 
-`csp-bot` has a few system-level dependencies which you can install from your machine package manager. Other package managers like `conda`, `nix`, etc, should also work fine.
-
 ## Clone
 
 Clone the repo with:
 
 ```bash
-git clone https://github.com/point72/csp-bot.git
+git clone https://github.com/Point72/csp-bot.git
 cd csp-bot
 ```
 
@@ -61,39 +59,32 @@ make build
 
 `csp-bot` has linting and auto formatting.
 
-| Language | Linter      | Autoformatter | Description |
-| :------- | :---------- | :------------ | :---------- |
-| Python   | `ruff`      | `ruff`        | Style       |
-| Markdown | `mdformat`  | `mdformat`    | Style       |
-| Markdown | `codespell` |               | Spelling    |
+| Language | Linter     | Autoformatter | Description |
+| :------- | :--------- | :------------ | :---------- |
+| Python   | `ruff`     | `ruff`        | Style       |
+| Python   | `ruff`     | `ruff`        | Imports     |
+| Markdown | `prettier` | `prettier`    | Style       |
 
 **Python Linting**
 
 ```bash
-make lint-py
+make lint
 ```
 
 **Python Autoformatting**
 
 ```bash
-make fix-py
+make fix
 ```
 
 **Documentation Linting**
 
-```bash
-make lint-docs
-```
-
-**Documentation Autoformatting**
-
-```bash
-make fix-docs
-```
+We use `prettier` for our Markdown linting, so follow the above docs.
 
 ## Testing
 
-`csp-bot` has extensive Python tests. The tests can be run via `pytest`. First, install the Python development dependencies with
+`csp-bot` has Python tests, which can be run via `pytest`.
+First, install the Python development dependencies with
 
 ```bash
 make develop

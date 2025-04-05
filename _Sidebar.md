@@ -11,13 +11,14 @@ Notes for editors:
 **Get Started**
 
 - [Installation](Installation)
-- [First steps](First-Steps)
+- [Overview](Overview)
+- [Configuration](Configuration)
 
-**References**
+**For Developers**
 
-- [API Reference](API-Reference)
+Coming soon!
 
-**Developer Guide**
+**For Contributors**
 
 - [Contributing](Contribute)
 - [Development Setup](Local-Development-Setup)
