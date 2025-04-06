@@ -14,6 +14,37 @@ It is is composed of two major components:
 
 ## First Example
 
+```python
+from typing import Mapping, Type
+from csp_bot.structs import BotCommand, Message
+from csp_bot.commands import ReplyToOtherCommand, BaseCommandModel, BaseCommand, mention_user
+
+
+class HelloCommand(ReplyToOtherCommand):
+    def command(self) -> str:
+        return "hello"
+
+    def name(self) -> str:
+        return "Hello"
+
+    def help(self) -> str:
+        return "Say hello to the tagged users. Syntax: /hello [user tags]"
+
+    def execute(self, command: BotCommand) -> Message:
+        author = mention_user(command.source.id, command.backend)
+        target = [mention_user(user.id, command.backend) for user in command.targets]
+        message = f"{author} says hello to {' '.join(target)}!"
+        return Message(
+            msg=message,
+            channel=command.channel,
+            backend=command.backend,
+        )
+
+
+class HelloCommandModel(BaseCommandModel):
+    command: Type[BaseCommand] = HelloCommand
+```
+
 ## Commands
 
 ## Feature Matrix
