@@ -17,7 +17,15 @@
 `csp-bot` is a framework for building chat bots.
 It is built on [csp](https://github.com/point72/csp), [csp-gateway](https://github.com/point72/csp-gateway), and [ccflow](https://github.com/point72/ccflow)
 
-`csp-bot` makes it easy to build extensible command-driven bots.
+`csp-bot` makes it easy to build extensible command-driven bots, and has some key features:
+
+- connect to multiple backend chat platforms from the same instance
+- register custom commands across backends
+- create scheduled commands
+- create asynchronous commands
+- tag users
+- redirect commands across rooms/channels
+- and more!
 
 For a detailed overview and examples, see our [Documentation](https://github.com/Point72/csp-bot/wiki/Overview).
 

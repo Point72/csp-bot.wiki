@@ -13,6 +13,7 @@ Notes for editors:
 - [Installation](Installation)
 - [Overview](Overview)
 - [Configuration](Configuration)
+- [Advanced](Advanced)
 
 **For Developers**
 
