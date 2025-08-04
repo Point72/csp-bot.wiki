@@ -2,17 +2,17 @@
 
 It is is composed of two major components:
 
-- Engine: [csp](https://github.com/point72/csp) and [csp-gateway](https://github.com/point72/csp-gateway), a streaming, complex event processor core and corresponding application framework
-- Configuration: [ccflow](https://github.com/point72/ccflow), a [Pydantic](https://docs.pydantic.dev/latest/)/[Hydra](https://hydra.cc) based extensible, composeable dependency injection and configuration framework
+*   Engine: [csp](https://github.com/point72/csp) and [csp-gateway](https://github.com/point72/csp-gateway), a streaming, complex event processor core and corresponding application framework
+*   Configuration: [ccflow](https://github.com/point72/ccflow), a [Pydantic](https://docs.pydantic.dev/latest/)/[Hydra](https://hydra.cc) based extensible, composeable dependency injection and configuration framework
 
 ## Table of Contents
 
-- [Table of Contents](#table-of-contents)
-- [Running the bot](#running-the-bot)
-- [Available Commands](#available-commands)
-- [Writing commands](#writing-commands)
-- [Backend Feature Matrix](#backend-feature-matrix)
-- [Response Formatting](#response-formatting)
+*   [Table of Contents](#table-of-contents)
+*   [Running the bot](#running-the-bot)
+*   [Available Commands](#available-commands)
+*   [Writing commands](#writing-commands)
+*   [Backend Feature Matrix](#backend-feature-matrix)
+*   [Response Formatting](#response-formatting)
 
 ## Running the bot
 
@@ -23,7 +23,7 @@ We can follow the documentation on [csp-adapter-slack](https://github.com/point7
 At the end of this setup, we should have two tokens: an "app token" and a "bot token".
 Put these in files `.slack_app_token` and `.slack_bot_token`, respectively.
 
-> [!WARNING]
+> \[!WARNING]
 >
 > Be sure to avoid committing any tokens for any backends in public repos.
 
@@ -98,7 +98,7 @@ class HelloCommandModel(BaseCommandModel):
 To select commands, including custom commands, follow the documentation in [Configuration](Configuration).
 For example, with a Slack bot and the above command in `hello.py`:
 
-**my_bot_config/bot/slack_with_hello.yaml**
+**my\_bot\_config/bot/slack\_with\_hello.yaml**
 
 ```yaml
 # @package _global_

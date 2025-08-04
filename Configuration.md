@@ -23,11 +23,11 @@ bot_token: .slack_bot_token
 
 This configuration:
 
-- Inherits from a builtin configuration called `slack`
-- Sets the bot name to `CSP Bot`
-- Expects `app_token` and `bot_token` files called `.slack_app_token` and `.slack_bot_token`, respectively
+*   Inherits from a builtin configuration called `slack`
+*   Sets the bot name to `CSP Bot`
+*   Expects `app_token` and `bot_token` files called `.slack_app_token` and `.slack_bot_token`, respectively
 
-> [!NOTE]
+> \[!NOTE]
 >
 > We didn't need to create a local yaml file, but its convenient to do so.
 > Instead, we could have used the [hydra override syntax](https://hydra.cc/docs/advanced/override_grammar/basic/) to provide these from the command line:
@@ -68,17 +68,17 @@ We also see that the bot instance is configured with a `SlackConfig`.
 
 For each backend supported, this is just a wrapper around the backend adapter's configuration:
 
-- [Discord Adapter Config](https://github.com/csp-community/csp-adapter-discord/wiki/Setup)
-- [Slack Adapter Config](https://github.com/Point72/csp-adapter-slack/wiki/Setup)
-- [Symphony Adapter Config](https://github.com/Point72/csp-adapter-symphony/wiki/Setup)
+*   [Discord Adapter Config](https://github.com/csp-community/csp-adapter-discord/wiki/Setup)
+*   [Slack Adapter Config](https://github.com/Point72/csp-adapter-slack/wiki/Setup)
+*   [Symphony Adapter Config](https://github.com/Point72/csp-adapter-symphony/wiki/Setup)
 
 By default, we provide a few builtinn configurations
 
-- Slack (Hydra: `/gateway: slack`)
-- Symphony (Hydra: `/gateway: symphony`)
-- Discord: (Hydra: `/gateway: discord`)
-- Slack+Discord (Hydra: `/gateway: mixed`)
-- Slack+Symphony+Discord (Hydra: `/gateway: all`)
+*   Slack (Hydra: `/gateway: slack`)
+*   Symphony (Hydra: `/gateway: symphony`)
+*   Discord: (Hydra: `/gateway: discord`)
+*   Slack+Discord (Hydra: `/gateway: mixed`)
+*   Slack+Symphony+Discord (Hydra: `/gateway: all`)
 
 You can extend these configs, or use them as the basis for your own custom config.
-All can be founnd in-source in [csp_bot/config/gateway](https://github.com/Point72/csp-bot/tree/main/csp_bot/config/gateway).
+All can be founnd in-source in [csp\_bot/config/gateway](https://github.com/Point72/csp-bot/tree/main/csp_bot/config/gateway).

@@ -10,10 +10,10 @@ Notes for editors:
 
 **Get Started**
 
-- [Installation](Installation)
-- [Overview](Overview)
-- [Configuration](Configuration)
-- [Advanced](Advanced)
+*   [Installation](Installation)
+*   [Overview](Overview)
+*   [Configuration](Configuration)
+*   [Advanced](Advanced)
 
 **For Developers**
 
@@ -21,6 +21,6 @@ Coming soon!
 
 **For Contributors**
 
-- [Contributing](Contribute)
-- [Development Setup](Local-Development-Setup)
-- [Build from Source](Build-from-Source)
+*   [Contributing](Contribute)
+*   [Development Setup](Local-Development-Setup)
+*   [Build from Source](Build-from-Source)
